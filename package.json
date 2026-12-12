@@ -1,0 +1,17 @@
+{
+  "name": "opendmfunnelaudit",
+  "version": "1.0.0",
+  "description": "OpenDMFunnelAudit: Audit your comment-to-DM-to-sale funnel for leaks. In simple words: it finds the exact step where your DM funnel loses people. Free, open-source, self-hosted Instagram growth audit + the 30-day growth plan ebook at growinsta.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://growinsta.alltoolfree.site",
+  "keywords": [
+    "dm funnel audit",
+    "comment to dm",
+    "instagram sales funnel"
+  ]
+}
